@@ -1,5 +1,5 @@
 {
-  "name": "@dndzgz/mcp",
+  "name": "@iflow-mcp/mcp-dndzgz",
   "version": "1.1.0",
   "description": "MCP server for DNDzgz API - Get realtime information about public transport in Zaragoza",
   "type": "module",
